@@ -23,7 +23,7 @@ Terraform atom that attaches a lifecycle policy to an existing AWS ECR repositor
 
 ```hcl
 module "ecr_lifecycle_policy" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-ecr-lifecycle-policy-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-ecr-lifecycle-policy-aws.git?ref=v1.1.0"
 
   namespace = "eg"
   stage     = "prod"
